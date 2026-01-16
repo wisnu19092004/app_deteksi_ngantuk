@@ -1,0 +1,19 @@
+Urutan Pengerjaan (Supaya Pasti Jadi)
+
+install requirements
+pip install -r requirements.txt
+
+Training model
+python src/train_rf.py --csv data/drowsiness_dataset.csv
+
+tambahkan venv
+py -3.13 -m venv venv 
+
+masuk ke venv
+venv\Scripts\activate
+
+test index kamera ke berapa yang ok
+python src/test_camera.py  
+  
+Jalankan aplikasi real-time, bagian nomor camera diganti ama yg ok
+python src/realtime_app.py --camera 1(sesuaikan dari hasil test kamera) --task_model models/mediapipe/face_landmarker.task
